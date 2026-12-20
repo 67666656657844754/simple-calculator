@@ -10,14 +10,13 @@ root.geometry("200x250")
 #background color
 root.resizable(False, False)
 
-root.config(bg="white")
+#root.config(bg="white")
 
 def write(text):
     #Append the supplied text to the calculator's input field.
     ent.insert(END, text)
     
 
-    
 def clear():
     #Remove all text from the calculator's input field
     ent.delete(0, END)
